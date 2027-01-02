@@ -11,7 +11,7 @@ services:
       MUSICBRAINZ_CONTACT: ${MUSICBRAINZ_CONTACT:-}
       SEED_DEMO: ${SEED_DEMO:-1}
       UPDATE_URL: ${UPDATE_URL:-}
-      TZ: Europe/Berlin
+      TZ: ${TZ:-Europe/Berlin}
     volumes:
       - vinyl-data:/data # die Sammlung, nicht löschen
 

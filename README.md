@@ -48,7 +48,7 @@ Wer Docker schon über [Portainer](https://www.portainer.io) verwaltet, fügt do
          MUSICBRAINZ_CONTACT: ${MUSICBRAINZ_CONTACT:-}
          SEED_DEMO: ${SEED_DEMO:-1}
          UPDATE_URL: ${UPDATE_URL:-}
-         TZ: Europe/Berlin
+         TZ: ${TZ:-Europe/Berlin}
        volumes:
          - vinyl-data:/data # die Sammlung, nicht löschen
 
@@ -84,6 +84,7 @@ Wer Docker schon über [Portainer](https://www.portainer.io) verwaltet, fügt do
 | `MUSICBRAINZ_CONTACT` | deine E-Mail-Adresse, für fehlende Studioalben |
 | `VINYL_HOST` | Adresse des Rechners, z. B. `192.168.178.20`, für die Live-Kamera am Handy |
 | `SEED_DEMO` | `0`, wenn du keine Beispielplatten willst (schon vor dem ersten Start eintragen) |
+| `TZ` | deine Zeitzone, z. B. `Europe/London`, falls nicht `Europe/Berlin` |
 | `HTTP_PORT` / `HTTPS_PORT` | andere Ports, falls 8484 oder 8443 belegt sind |
 | `UPDATE_URL` | `aus`, wenn die App nicht nach neuen Versionen schauen soll |
 

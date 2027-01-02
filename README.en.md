@@ -50,7 +50,7 @@ If you already manage Docker with [Portainer](https://www.portainer.io), you onl
          MUSICBRAINZ_CONTACT: ${MUSICBRAINZ_CONTACT:-}
          SEED_DEMO: ${SEED_DEMO:-1}
          UPDATE_URL: ${UPDATE_URL:-}
-         TZ: Europe/Berlin
+         TZ: ${TZ:-Europe/Berlin}
        volumes:
          - vinyl-data:/data # the collection, do not delete
 
@@ -86,6 +86,7 @@ If you already manage Docker with [Portainer](https://www.portainer.io), you onl
 | `MUSICBRAINZ_CONTACT` | your email address, for missing studio albums |
 | `VINYL_HOST` | address of the computer, e.g. `192.168.178.20`, for the live camera on the phone |
 | `SEED_DEMO` | `0` if you do not want example records (enter it before the first start) |
+| `TZ` | your time zone, e.g. `Europe/London`, if it is not `Europe/Berlin` |
 | `HTTP_PORT` / `HTTPS_PORT` | other ports if 8484 or 8443 are in use |
 | `UPDATE_URL` | `aus` (German for “off”) if the app should not look for new versions |
 
